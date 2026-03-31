@@ -1,0 +1,357 @@
+@import url('reset.css');
+@import url('layout.css');
+@import url('components.css');
+@import url('pages.css');
+/* ==========================================
+ * ☀️ AÇIK TEMA (LIGHT MODE) - KESİN VE KAPSAMLI ÇÖZÜM
+ * ========================================== */
+
+/* 1. Kök Arka Plan ve Ana Yazı Rengi */
+body.light-theme, 
+body.light-theme html {
+    background-color: #f0f2f5 !important;
+    color: #1a1d20 !important;
+}
+
+/* 2. Ana Paneller, Header, Modallar ve Kartlar (Beyaz Arka Plan) */
+body.light-theme #main-container,
+body.light-theme #main-header,
+body.light-theme .modal-box,
+body.light-theme .dict-box,
+body.light-theme .quiz-card,
+body.light-theme .input-panel,
+body.light-theme .video-setup-box,
+body.light-theme .deck-section,
+body.light-theme #wpop,
+body.light-theme .tts-panel,
+body.light-theme .cloud-sync-panel,
+body.light-theme #radio-player-box,
+body.light-theme .osym-modal,
+body.light-theme .osym-header,
+body.light-theme #toast {
+    background-color: #ffffff !important;
+    border-color: #dee2e6 !important;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05) !important;
+    color: #1a1d20 !important;
+}
+
+/* 3. İkincil Alanlar, Tablolar ve Yönergeler (Açık Gri Arka Plan) */
+body.light-theme .text-card,
+body.light-theme .word-item,
+body.light-theme .deck-header,
+body.light-theme .osym-bottom-bar,
+body.light-theme .prac-q-box,
+body.light-theme .wpop-header,
+body.light-theme th,
+body.light-theme td,
+body.light-theme .admin-q-block,
+body.light-theme .admin-table,
+body.light-theme div[style*="background:#090b10"] {
+    background-color: #f8f9fa !important;
+    border-color: #dee2e6 !important;
+    color: #1a1d20 !important;
+}
+
+/* 4. Form Elemanları (Inputlar, Selectler, Textarealar) */
+body.light-theme input[type="text"],
+body.light-theme input[type="password"],
+body.light-theme input[type="number"],
+body.light-theme textarea,
+body.light-theme select,
+body.light-theme .auth-input,
+body.light-theme .prac-input,
+body.light-theme .prac-select,
+body.light-theme .cloze-inline-input,
+body.light-theme .cloze-inline-select {
+    background-color: #ffffff !important;
+    color: #1a1d20 !important;
+    border: 1px solid #ced4da !important;
+}
+
+/* 5. Form Focus (Odaklanma) Efektleri */
+body.light-theme input:focus,
+body.light-theme textarea:focus,
+body.light-theme select:focus,
+body.light-theme .auth-input:focus,
+body.light-theme .prac-input:focus,
+body.light-theme .cloze-inline-input:focus {
+    border-color: #0d6efd !important;
+    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.2) !important;
+    background-color: #ffffff !important;
+    outline: none !important;
+}
+
+/* 6. Buton Ayarlamaları (Ana Sekmeler ve Alt Sekmeler) */
+body.light-theme .main-tab-btn {
+    color: #6c757d !important;
+    background: transparent !important;
+}
+body.light-theme .main-tab-btn.active {
+    color: #0d6efd !important;
+    border-bottom-color: #0d6efd !important;
+}
+body.light-theme .main-tab-btn:hover {
+    color: #1a1d20 !important;
+}
+
+body.light-theme .sub-tab-btn { 
+    background: #f8f9fa !important; 
+    color: #6c757d !important; 
+    border-color: #dee2e6 !important; 
+}
+body.light-theme .sub-tab-btn.active { 
+    background: #e9ecef !important; 
+    color: #0d6efd !important; 
+    border-color: #0d6efd !important; 
+}
+
+/* 7. Metin Renkleri (Inline Siyahları Ezmek İçin) */
+body.light-theme h1, body.light-theme h2, body.light-theme h3, 
+body.light-theme h4, body.light-theme p, body.light-theme label,
+body.light-theme .text-card-title, body.light-theme strong {
+    color: #1a1d20 !important;
+}
+
+body.light-theme small, 
+body.light-theme .text-dim,
+body.light-theme span[style*="color:var(--text-dim)"] {
+    color: #6c757d !important;
+}
+
+/* 8. Tema Değiştirme Butonu ve Kloze Test Numaraları */
+body.light-theme #theme-toggle-btn { 
+    background: #ffffff !important; 
+    border-color: #dee2e6 !important;
+    color: #1a1d20 !important;
+}
+body.light-theme .cloze-number { 
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important; 
+    color: #ffffff !important; /* İçindeki rakam beyaz kalsın */
+}
+
+/* ==========================================
+ * ☀️ AÇIK TEMA (LIGHT MODE) - İNATÇI ELEMANLAR İÇİN EK ÇÖZÜM
+ * ========================================== */
+
+/* 1. Tüm Açılır Pencereler (Select ve Option'lar) */
+body.light-theme select,
+body.light-theme select option,
+body.light-theme #deck-view-select,
+body.light-theme #quiz-deck-select,
+body.light-theme #quiz-limit-select,
+body.light-theme #quiz-mode-select,
+body.light-theme .action-select {
+    background-color: #ffffff !important;
+    color: #1a1d20 !important;
+    border: 1px solid #ced4da !important;
+    background-image: none !important; /* Tarayıcı varsayılan koyu oklarını siler */
+}
+
+/* 2. Öğretici Test ve Alıştırma Butonları (Çoktan Seçmeli, D/Y vb.) */
+body.light-theme .prac-mc-btn,
+body.light-theme .prac-tf-btn,
+body.light-theme .quiz-option-btn,
+body.light-theme .action-btn-secondary,
+body.light-theme .secondary-btn,
+body.light-theme button[id^="btn-"] {
+    background-color: #ffffff !important;
+    color: #1a1d20 !important;
+    border: 1px solid #ced4da !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05) !important;
+}
+
+/* Test Butonları Hover (Üzerine Gelince) Efekti */
+body.light-theme .prac-mc-btn:hover,
+body.light-theme .prac-tf-btn:hover,
+body.light-theme .secondary-btn:hover,
+body.light-theme button[id^="btn-"]:hover {
+    background-color: #f0f2f5 !important;
+    border-color: #0d6efd !important;
+}
+
+/* 3. Ses Seviyesi / Hız Çubuğu (Range Input) */
+body.light-theme input[type="range"] {
+    background: #ced4da !important;
+    accent-color: #0d6efd !important; /* Çubuğun kayan mavi kısmı */
+}
+
+body.light-theme #tts-speed-label,
+body.light-theme #tts-status-text {
+    color: #1a1d20 !important;
+}
+
+/* Test İçi İlerleme Çubuğu ve Geri Bildirimler */
+body.light-theme .progress-container {
+    background-color: #dee2e6 !important;
+}
+body.light-theme #quiz-progress-text {
+    color: #1a1d20 !important;
+}
+
+/* ==========================================
+ * ☀️ AÇIK TEMA - İNATÇI ELEMANLAR İÇİN NÜKLEER ÇÖZÜM
+ * ========================================== */
+
+/* 1. Tüm Açılır Menüler (HTML içinde style ile yazılmış olsa bile ezer) */
+body.light-theme select,
+body.light-theme select[style],
+body.light-theme option {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    color: #1a1d20 !important;
+    border: 1px solid #ced4da !important;
+}
+
+/* 2. Öğretici Test (Quiz) Butonları ve Alıştırma Butonları */
+body.light-theme #quiz-work-area button,
+body.light-theme .prac-mc-btn,
+body.light-theme .prac-tf-btn {
+    background-color: #ffffff !important;
+    background-image: none !important;
+    color: #1a1d20 !important;
+    border: 1px solid #adb5bd !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05) !important;
+    text-shadow: none !important;
+}
+
+body.light-theme #quiz-work-area button:hover,
+body.light-theme .prac-mc-btn:hover,
+body.light-theme .prac-tf-btn:hover {
+    background-color: #e9ecef !important;
+    border-color: #0d6efd !important;
+    color: #0d6efd !important;
+}
+
+/* 3. Ses Çubuğu (Range) ve Sağ Üstteki Butonlar */
+body.light-theme input[type="range"],
+body.light-theme input[type="range"][style] {
+    background: #ced4da !important;
+    background-color: #ced4da !important;
+}
+
+body.light-theme #tts-speed-label,
+body.light-theme .panel-info p,
+body.light-theme .tts-speed-label {
+    color: #1a1d20 !important;
+}
+
+/* ==========================================
+ * ☀️ AÇIK TEMA - ÖRNEK METİNLER, KUTULAR VE BUTONLAR
+ * ========================================== */
+
+/* 1. Örnek Metinler Alanı (Arka Plan ve Çerçeveler) */
+body.light-theme .input-section,
+body.light-theme .player-header,
+body.light-theme #reader,
+body.light-theme .practice-text-panel,
+body.light-theme .practice-questions-panel {
+    background-color: #ffffff !important;
+    border: 1px solid #dee2e6 !important;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.03) !important;
+    color: #1a1d20 !important;
+}
+
+/* 2. Alt Sekmeler (Örnek Metinler, Kendi Metnimi Gir vb.) */
+body.light-theme .input-tabs {
+    border-bottom-color: #dee2e6 !important;
+}
+
+body.light-theme button.sub-tab-btn {
+    background-color: #f8f9fa !important;
+    color: #495057 !important;
+    border: 1px solid #dee2e6 !important;
+}
+
+body.light-theme button.sub-tab-btn:hover {
+    background-color: #e2e6ea !important;
+    color: #0d6efd !important;
+}
+
+body.light-theme button.sub-tab-btn.active {
+    background-color: #ffffff !important;
+    color: #0d6efd !important;
+    border-color: #0d6efd !important;
+    box-shadow: 0 2px 5px rgba(13, 110, 253, 0.15) !important;
+    font-weight: bold !important;
+}
+
+/* 3. Genel Butonlar (Kaydet, Temizle, Çeviri vb.) */
+body.light-theme .secondary-btn,
+body.light-theme .action-btn-secondary {
+    background-color: #f8f9fa !important;
+    color: #1a1d20 !important;
+    border: 1px solid #ced4da !important;
+}
+
+body.light-theme .secondary-btn:hover,
+body.light-theme .action-btn-secondary:hover {
+    background-color: #e2e6ea !important;
+    color: #0d6efd !important;
+    border-color: #0d6efd !important;
+}
+
+/* 4. Açılır Menü Oklarını Düzeltme */
+body.light-theme select {
+    background-image: none !important; /* Koyu temadan kalan siyah okları gizler */
+}
+
+/* ==========================================
+ * ☀️ AÇIK TEMA - TV, RADYO, GAZETE VE SEVİYE BUTONLARI (KESİN ÇÖZÜM)
+ * ========================================== */
+
+/* 1. TV, Radyo, Gazete, Sınav ve Okuma Kartları */
+body.light-theme #tv-grid-container div,
+body.light-theme #radio-grid-container div,
+body.light-theme #news-grid-container div,
+body.light-theme #video-grid-container div,
+body.light-theme #text-grid-container div,
+body.light-theme #exam-grid-container div {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    border-color: #dee2e6 !important;
+    color: #1a1d20 !important;
+}
+
+/* Kartların içindeki metinler (Haber başlıkları, Kanal isimleri vb.) */
+body.light-theme #tv-grid-container *,
+body.light-theme #radio-grid-container *,
+body.light-theme #news-grid-container *,
+body.light-theme #text-grid-container * {
+    color: #1a1d20 !important;
+}
+
+/* 2. Kategori Filtre Butonları (A1 Seviyesi, Sokak Röportajı vb.) */
+body.light-theme #text-category-filters button,
+body.light-theme #video-category-filters button,
+body.light-theme .category-filters button {
+    background: #f8f9fa !important;
+    background-color: #f8f9fa !important;
+    color: #495057 !important;
+    border: 1px solid #dee2e6 !important;
+}
+
+/* Aktif (Seçili) Kategori Butonu */
+body.light-theme #text-category-filters button.active,
+body.light-theme #video-category-filters button.active,
+body.light-theme .category-filters button[style*="background"] {
+    background: #0d6efd !important;
+    background-color: #0d6efd !important;
+    color: #ffffff !important;
+    border-color: #0d6efd !important;
+}
+
+/* 3. 🔊 Dinle (Hoparlör) Simgesi Arka Planı */
+body.light-theme button[onclick*="speakGreek"],
+body.light-theme .word-item-tts,
+body.light-theme .popup-speak-btn {
+    background: #e9ecef !important;
+    background-color: #e9ecef !important;
+    color: #0d6efd !important;
+    border-color: #ced4da !important;
+}
+
+body.light-theme button[onclick*="speakGreek"]:hover {
+    background: #0d6efd !important;
+    background-color: #0d6efd !important;
+    color: #ffffff !important;
+}
